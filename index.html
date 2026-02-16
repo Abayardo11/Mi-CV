@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Abel Alejandro Bayardo Perez</title>
+    <!-- DESAFÍO PLUS: Añadir favicon aquí -->
+</head>
+<body>
+
+    <!-- ====================
+         HEADER: Tu nombre y título profesional
+         ==================== -->
+    <header>
+        <!-- COMPLETAR: Tu nombre completo -->
+        <h1>Abel Alejandro Bayardo Perez</h1>
+
+        <!-- COMPLETAR: Tu título profesional o lo que estudias -->
+        <p>Soy un estudiante de la carrera de ingenieria de software de la facultad de telematica,
+            Actualmente estoy cursando 4to semestre y espero aprender mucho sobre programacion.
+        </p>
+    </header>
+
+    <!-- ====================
+         MAIN: Contenido principal del CV
+         ==================== -->
+    <main>
+
+        <!-- SECCIÓN: Sobre Mí -->
+        <section id="sobre-mi">
+            <h2>Sobre Mí</h2>
+
+            <!-- COMPLETAR: Breve descripción de ti (2-4 líneas) -->
+            <p>
+                Soy un estudiante que le gusta mucho la tecnologia, actualmente estoy en el 4to semestre de la carrera,
+                y  ya que termine la carrera espero en un futuro poder tener un trabajo en este mundo de la tecnologia.
+            </p>
+
+            <!-- OPCIONAL: Segundo párrafo si necesitas más espacio -->
+            <p>
+            Mis intereses en general es conocer las diferentes areas que me ofrece la carrera para tener un poco de experiencias en cada Una
+            de ellas y asi saber a que me gustaria dedicarme el dia que tenga que trabajar.
+            </p>
+        </section>
+
+        <!-- SECCIÓN: Experiencia / Educación -->
+        <section id="experiencia">
+            <h2>Experiencia y Educación</h2>
+
+            <!-- Usamos una lista desordenada para items -->
+            <ul>
+                <!-- COMPLETAR: Item 1 -->
+                <li>
+                    <strong>Bachillerato</strong> - 2021-2024
+                    <br>
+                    Consolidar solida base de conocimientos, habilidades y valores para ingreso a la universidad.
+                </li>
+
+                <!-- COMPLETAR: Item 2 -->
+                <li>
+                    <strong>Ingenieria de software</strong> - 2024-2026
+                    <br>
+                    Adquirir nuevos conocimientos acerca del area de la tecnologia.
+                </li>
+
+            </ul>
+        </section>
+
+        <!-- SECCIÓN: Habilidades -->
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+
+            <!-- COMPLETAR: Lista de habilidades -->
+            <ul>
+                <li>Habilidad 1: Pensamiento Creativo</li>
+                <li>Habilidad 2: Trabajo en equipo</li>
+                <li>Habilidad 3: Puntualidad</li>
+                <li>Habilidad 4: Programacion</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN: Contacto (Formulario) -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <!-- 
+                FORMULARIO HTML5 CON VALIDACIÓN NATIVA
+                Nota: Esto no envía emails aún (necesita backend), 
+                pero valida que los datos sean correctos
+            -->
+            <form action="#" method="post">
+
+                <!-- Campo de Email con validación automática -->
+                <p>
+                    <label for="email">Tu Email:</label><br>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="ejemplo@correo.com"
+                        required
+                    >
+                </p>
+
+                <!-- Campo de Nombre (requerido) -->
+                <p>
+                    <label for="nombre">Tu Nombre:</label><br>
+                    <input 
+                        type="text" 
+                        id="nombre" 
+                        name="nombre" 
+                        placeholder="¿Quién eres?"
+                        required
+                        minlength="2"
+                    >
+                </p>
+
+                <!-- Campo de Mensaje -->
+                <p>
+                    <label for="mensaje">Mensaje:</label><br>
+                    <textarea 
+                        id="mensaje" 
+                        name="mensaje" 
+                        rows="4" 
+                        cols="50"
+                        placeholder="Escribe tu mensaje aquí..."
+                        required
+                        minlength="10"
+                    ></textarea>
+                </p>
+
+                <!-- Botón de envío -->
+                <button type="submit">Enviar Mensaje</button>
+
+            </form>
+
+            <!-- Información de contacto directo -->
+            <p>
+                <strong>Email directo:</strong> abelbayardo@gmail.com<br>
+                <strong>Teléfono:</strong> 312-123-45-67
+            </p>
+        </section>
+
+    </main>
+
+    <!-- ====================
+         FOOTER: Pie de página
+         ==================== -->
+    <footer>
+        <p>&copy; 2024 Abel Bayardo. CV creado con HTML5.</p>
+
+        <!-- OPCIONAL: Enlace a tu GitHub -->
+        <p>
+            <a href="https://github.com/[TU-USUARIO]" target="_blank">
+                Ver mi GitHub
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>
